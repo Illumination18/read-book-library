@@ -1,5 +1,21 @@
 [
   {
+    "id": "book-lut89f",
+    "title": "Habitos atómicos en acción",
+    "author": "James Clear",
+    "description": "Descubre cómo aplicar los principios de los hábitos atómicos en tu vida cotidiana. Aprende a construir rutinas positivas, eliminar comportamientos negativos y convertir pequeños cambios diarios en resultados duraderos.",
+    "category": "Business",
+    "language": "es",
+    "cover": "covers/book-lut89f.webp",
+    "coverUrl": "https://raw.githubusercontent.com/Illumination18/read-book-library/main/covers/book-lut89f.webp",
+    "fileUrl": "https://raw.githubusercontent.com/Illumination18/read-book-library/main/books/book-lut89f.epub",
+    "fileFormat": "epub",
+    "fileSizeBytes": 825786,
+    "publicationStatus": "published",
+    "createdAt": "2026-12-24T19:28:32.786Z",
+    "updatedAt": "2026-12-24T19:28:32.786Z"
+  },
+  {
     "id": "book-9f3vha",
     "title": "Hábitos Atómicos",
     "author": "James Clear",
