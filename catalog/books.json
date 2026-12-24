@@ -1,0 +1,19 @@
+[
+  {
+    "id": "book-9f3vha",
+    "title": "Hábitos Atómicos",
+    "author": "James Clear",
+    "description": "Hábitos Atómicos, de James Clear, enseña cómo pequeños cambios diarios pueden transformar tu vida. Descubre estrategias prácticas para crear buenos hábitos, eliminar los malos y alcanzar grandes resultados con constancia.",
+    "category": "Fiction",
+    "language": "es",
+    "cover": "covers/book-9f3vha.webp",
+    "coverUrl": "https://raw.githubusercontent.com/Illumination18/read-book-library/main/covers/book-9f3vha.webp",
+    "fileUrl": "https://raw.githubusercontent.com/Illumination18/read-book-library/main/books/book-9f3vha.epub",
+    "fileFormat": "epub",
+    "fileSizeBytes": 1103697,
+    "pageCount": 328,
+    "publicationStatus": "published",
+    "createdAt": "2026-12-24T18:55:35.443Z",
+    "updatedAt": "2026-12-24T18:55:35.443Z"
+  }
+]
