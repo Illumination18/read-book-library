@@ -1,5 +1,21 @@
 [
   {
+    "id": "book-qs9soz",
+    "title": "VEINTE  POEMAS DE AMOR  Y UNA CANCIÓN DESESPERADA",
+    "author": "Pablo Neruda",
+    "description": "Veinte poemas de amor y una canción desesperada, de Pablo Neruda, es una de las obras más emblemáticas de la poesía universal. A través de veinte poemas y una canción final, el autor explora la intensidad del amor, el deseo, la pasión, la nostalgia y el dolor de la pérdida. Con un lenguaje profundamente emotivo y lleno de imágenes de la naturaleza, Neruda expresa los sentimientos más íntimos del ser humano, desde la belleza de enamorarse hasta la tristeza de un amor que se desvanece. Una obra que invita a reflexionar sobre el amor, los recuerdos y las emociones que permanecen incluso cuando alguien ya no está.",
+    "category": "Poetry",
+    "language": "es",
+    "cover": "covers/book-qs9soz.webp",
+    "coverUrl": "https://raw.githubusercontent.com/Illumination18/read-book-library/main/covers/book-qs9soz.webp",
+    "fileUrl": "https://raw.githubusercontent.com/Illumination18/read-book-library/main/books/book-qs9soz.epub",
+    "fileFormat": "epub",
+    "fileSizeBytes": 152101,
+    "publicationStatus": "published",
+    "createdAt": "2026-12-27T20:00:42.241Z",
+    "updatedAt": "2026-12-27T20:00:42.241Z"
+  },
+  {
     "id": "book-lut89f",
     "title": "Habitos atómicos en acción",
     "author": "James Clear",
