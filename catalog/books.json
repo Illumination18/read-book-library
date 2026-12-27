@@ -1,5 +1,21 @@
 [
   {
+    "id": "book-d1m5ap",
+    "title": "El principito",
+    "author": "Antoine de Saint-Exupéry",
+    "description": "Un pequeño príncipe emprende un viaje por diferentes planetas, donde conoce personajes que le enseñan valiosas lecciones sobre el amor, la amistad, la soledad y la vida. A través de sus aventuras, descubre el verdadero significado de los sentimientos y comprende que las cosas más importantes no siempre pueden verse, sino sentirse. Una historia conmovedora que invita a reflexionar sobre la infancia, las relaciones humanas y aquello que realmente tiene valor.",
+    "category": "Literatura clásica",
+    "language": "es",
+    "cover": "covers/book-d1m5ap.webp",
+    "coverUrl": "https://raw.githubusercontent.com/Illumination18/read-book-library/main/covers/book-d1m5ap.webp",
+    "fileUrl": "https://raw.githubusercontent.com/Illumination18/read-book-library/main/books/book-d1m5ap.epub",
+    "fileFormat": "epub",
+    "fileSizeBytes": 424537,
+    "publicationStatus": "published",
+    "createdAt": "2026-12-27T20:06:38.197Z",
+    "updatedAt": "2026-12-27T20:06:38.197Z"
+  },
+  {
     "id": "book-qs9soz",
     "title": "VEINTE  POEMAS DE AMOR  Y UNA CANCIÓN DESESPERADA",
     "author": "Pablo Neruda",
